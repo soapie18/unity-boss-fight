@@ -26,7 +26,7 @@ public class InteractionPrompt : MonoBehaviour
         sprite.color = off;
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnOverlap(Collider other)
     {
         Debug.Log("hi");
         Show();

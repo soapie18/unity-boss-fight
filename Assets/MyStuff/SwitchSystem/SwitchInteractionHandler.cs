@@ -3,6 +3,7 @@ using UnityEngine;
 public class SwitchInteractionHandler : Interaction
 {
     private LinkedSwitch toggleableSwitch;
+    
 
     private void Awake()
     {
@@ -33,8 +34,4 @@ public class SwitchInteractionHandler : Interaction
         toggleableSwitch.Triggered?.Invoke();
     }
 
-    public void ResetInteractableState()
-    {
-        //interactionAvailable = true;
-    }
 }

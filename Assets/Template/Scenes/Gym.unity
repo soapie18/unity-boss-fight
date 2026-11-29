@@ -150,13 +150,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 19033058}
 --- !u!4 &19033056
 Transform:
   m_ObjectHideFlags: 0
@@ -206,65 +199,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 1760944325}
   - {fileID: 47372287}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 543722522}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 543722522}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1 &47372286
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,65 +243,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 19033058}
   - {fileID: 1760944325}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1814278337}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1814278337}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!65 &47372288
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -388,13 +289,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 47372287}
 --- !u!4 &47372290
 Transform:
   m_ObjectHideFlags: 0
@@ -2827,39 +2721,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1767536431}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2118190051}
-        m_TargetAssemblyTypeName: ObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOnSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 194413573}
-        m_TargetAssemblyTypeName: ObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOffSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
       m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
+  twinSwitch: {fileID: 1767536431}
 --- !u!65 &222246391
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2893,13 +2765,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 222246390}
 --- !u!4 &222246393
 Transform:
   m_ObjectHideFlags: 0
@@ -3043,41 +2908,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 1697967282}
   - {fileID: 1004854919}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 230902441}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 230902441}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &230902441
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3106,13 +2949,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 230902440}
 --- !u!1 &270929215
 GameObject:
   m_ObjectHideFlags: 0
@@ -3559,18 +3395,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 313637053}
   m_Mesh: {fileID: 4300002, guid: ed8aef541c4d91c46b4bba37be9ab928, type: 3}
---- !u!114 &334718038 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7480140271661540247, guid: 30232c1fa8198724a85257b6758ca068,
-    type: 3}
-  m_PrefabInstance: {fileID: 820892835258906430}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 37d8af8dcc46840448adf12705a32cc0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RotateTween
 --- !u!1 &335459171
 GameObject:
   m_ObjectHideFlags: 0
@@ -3713,39 +3537,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1387079162}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 335459177}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 335459177}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 1387079162}
 --- !u!1 &377437059
 GameObject:
   m_ObjectHideFlags: 0
@@ -5078,9 +4880,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44d21b0e1356f104c824787c3a6bae46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ToggleableLight
+  lightSource: {fileID: 0}
   fadeTime: 1
   defaultColour: {r: 1, g: 0, b: 0, a: 1}
   secondaryColor: {r: 0, g: 1, b: 0, a: 1}
+  defaultIntensity: 30
 --- !u!114 &583229711
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5560,13 +5364,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 665213587}
 --- !u!114 &665213587
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5579,87 +5376,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1624634329}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 758977421}
-        m_TargetAssemblyTypeName: RotateTween, Assembly-CSharp
-        m_MethodName: PauseRotation
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 583229710}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: FadeOutLight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1320841070}
-        m_TargetAssemblyTypeName: ToggleableBanisher, Assembly-CSharp
-        m_MethodName: SetTriggerInactive
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 758977421}
-        m_TargetAssemblyTypeName: RotateTween, Assembly-CSharp
-        m_MethodName: ResumeRotation
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 583229710}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: FadeInLight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1320841070}
-        m_TargetAssemblyTypeName: ToggleableBanisher, Assembly-CSharp
-        m_MethodName: SetTriggerActive
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 1624634329}
 --- !u!4 &665213588
 Transform:
   m_ObjectHideFlags: 0
@@ -5913,10 +5640,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RotateTween
   objectToRotate: {fileID: 758977425}
-  controller: {fileID: 975558800}
-  rotationMode: 2
-  cycleLength: 1
-  speedOfRotation: 45
+  axisOfRotation: 0
+  rotationTime: 0
+  rotationDistance: 0
 --- !u!65 &758977422
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6597,41 +6323,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 1697967282}
   - {fileID: 230902440}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1004854920}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1004854920}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1004854920
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6660,13 +6364,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1004854919}
 --- !u!1001 &1055025910
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6744,6 +6441,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.20000005
+      objectReference: {fileID: 0}
+    - target: {fileID: 8121961534616886647, guid: e6926cdf018a32743bf3689f64af1ae3,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.44500005
       objectReference: {fileID: 0}
     - target: {fileID: 8121961534616886647, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -7068,18 +6770,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0.139, y: 0.14599991}
   m_SizeDelta: {x: 4, y: 2}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1128405923 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 594232005302782420, guid: 30232c1fa8198724a85257b6758ca068,
-    type: 3}
-  m_PrefabInstance: {fileID: 820892835258906430}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b87059971dd49da439d66f486c55efcf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ToggleableBanisher
 --- !u!1 &1129250696
 GameObject:
   m_ObjectHideFlags: 0
@@ -7111,63 +6801,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1944399163}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1618675495}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOnSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1717501480}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOffSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1618675495}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: FlipDirectionUsedInSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1717501480}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: FlipDirectionUsedInSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
       m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
+  twinSwitch: {fileID: 1944399163}
 --- !u!65 &1129250698
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7201,13 +6845,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1129250697}
 --- !u!4 &1129250700
 Transform:
   m_ObjectHideFlags: 0
@@ -7627,18 +7264,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1197682289}
   m_Mesh: {fileID: 4300002, guid: ed8aef541c4d91c46b4bba37be9ab928, type: 3}
---- !u!114 &1268452947 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1742079004791737699, guid: 30232c1fa8198724a85257b6758ca068,
-    type: 3}
-  m_PrefabInstance: {fileID: 820892835258906430}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 44d21b0e1356f104c824787c3a6bae46, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ToggleableLight
 --- !u!1 &1268738407
 GameObject:
   m_ObjectHideFlags: 0
@@ -8130,39 +7755,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 0}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1296069360}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1296069360}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 0}
 --- !u!114 &1296069360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8549,39 +8152,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1296069359}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1387079163}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1387079163}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 1296069359}
 --- !u!114 &1387079163
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9075,13 +8656,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1624634329}
 --- !u!114 &1624634329
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9094,87 +8668,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 665213587}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 334718038}
-        m_TargetAssemblyTypeName: RotateTween, Assembly-CSharp
-        m_MethodName: PauseRotation
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1268452947}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: FadeOutLight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1128405923}
-        m_TargetAssemblyTypeName: ToggleableBanisher, Assembly-CSharp
-        m_MethodName: SetTriggerInactive
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 334718038}
-        m_TargetAssemblyTypeName: RotateTween, Assembly-CSharp
-        m_MethodName: ResumeRotation
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1268452947}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: FadeInLight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1128405923}
-        m_TargetAssemblyTypeName: ToggleableBanisher, Assembly-CSharp
-        m_MethodName: SetTriggerActive
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 665213587}
 --- !u!4 &1624634330
 Transform:
   m_ObjectHideFlags: 0
@@ -9334,41 +8838,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 1004854919}
   - {fileID: 230902440}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1697967281}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1697967281}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1697967283
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9381,25 +8863,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1697967282}
---- !u!114 &1717501480 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5173271367750936713, guid: fcb69e5abd12a86449d2e667c3c31a43,
-    type: 3}
-  m_PrefabInstance: {fileID: 1467932166562643676}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14bec84296c4da54f93dc1305c4ac25b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MovingObjectSpawner
 --- !u!1 &1726174620 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7104856239389809885, guid: e6926cdf018a32743bf3689f64af1ae3,
@@ -9773,13 +9236,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1760944325}
 --- !u!4 &1760944323
 Transform:
   m_ObjectHideFlags: 0
@@ -9829,65 +9285,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
+  interactable: 1
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
   linkedSwitches:
   - {fileID: 19033058}
   - {fileID: 47372287}
-  interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 131125634}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 131125634}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1184266458}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: DecideMovementNeeded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1 &1767536430
 GameObject:
   m_ObjectHideFlags: 0
@@ -9897,9 +9307,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1767536434}
-  - component: {fileID: 1767536433}
   - component: {fileID: 1767536432}
   - component: {fileID: 1767536431}
+  - component: {fileID: 1767536435}
   m_Layer: 0
   m_Name: SpawnerSwitch 1
   m_TagString: Untagged
@@ -9919,51 +9329,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 222246390}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2118190051}
-        m_TargetAssemblyTypeName: ObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOffSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 194413573}
-        m_TargetAssemblyTypeName: ObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOnSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+      m_Calls: []
+  OnStateB:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  twinSwitch: {fileID: 222246390}
 --- !u!65 &1767536432
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9985,25 +9361,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.40485, y: 1.3420702, z: 1.5199251}
   m_Center: {x: -1.4437733, y: 0.17103547, z: -0.25996256}
---- !u!114 &1767536433
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1767536430}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1767536431}
 --- !u!4 &1767536434
 Transform:
   m_ObjectHideFlags: 0
@@ -10020,6 +9377,26 @@ Transform:
   - {fileID: 1760590145}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1767536435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767536430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b92abba3a859a14cba9e1744a2a082e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchInteractionHandler
+  InteractionType: 0
+  _enabled: 1
+  <OneShot>k__BackingField: 0
+  <Duration>k__BackingField: 2
+  <ProgressMethod>k__BackingField: 0
+  timeout: 0.1
+  promptA: Flip Switch
+  promptB: Flip Again
 --- !u!1 &1790525299
 GameObject:
   m_ObjectHideFlags: 0
@@ -10932,63 +10309,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d404b0d800d25164988c56d75cafa780, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
-  twinSwitch: {fileID: 1129250697}
   interactable: 1
-  timed: 0
-  OnSwitchActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1618675495}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOffSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1717501480}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: TurnOnSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1618675495}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: FlipDirectionUsedInSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1717501480}
-        m_TargetAssemblyTypeName: MovingObjectSpawner, Assembly-CSharp
-        m_MethodName: FlipDirectionUsedInSpawner
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnSwitchDeactivate:
+  startInA: 0
+  onTimer: 0
+  timeActiveFor: 0
+  OnStateA:
     m_PersistentCalls:
       m_Calls: []
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls: []
+  twinSwitch: {fileID: 1129250697}
 --- !u!65 &1944399164
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11022,13 +10353,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42fc957e66f60d843994dde89e405dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionHandler
-  InteractionType: 0
-  _enabled: 1
-  <OneShot>k__BackingField: 0
-  <Duration>k__BackingField: 2
-  <ProgressMethod>k__BackingField: 0
-  timeout: 0.1
-  toggleableSwitch: {fileID: 1944399163}
 --- !u!4 &1944399166
 Transform:
   m_ObjectHideFlags: 0
@@ -12258,6 +11582,124 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ed8aef541c4d91c46b4bba37be9ab928, type: 3}
+--- !u!1001 &2256966599474050547
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 289009412765586457, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1674016686199821702, guid: 6b28629b01f3a19429d203cc11d89703,
+        type: 3}
+      propertyPath: m_Name
+      value: PromptUI
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6b28629b01f3a19429d203cc11d89703, type: 3}
 --- !u!1001 &2482573566597451598
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12912,3 +12354,4 @@ SceneRoots:
   - {fileID: 194413577}
   - {fileID: 820892835258906430}
   - {fileID: 758977425}
+  - {fileID: 2256966599474050547}

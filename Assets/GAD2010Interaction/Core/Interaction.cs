@@ -3,7 +3,8 @@ using UnityEngine;
 
 public class Interaction : MonoBehaviour
 {
-    [Header("General")]
+    public string promptText;
+
     [Tooltip("What type of interaction does this respond to?")]
     [SerializeField] Type InteractionType = Type.SHORT;
     public bool Enabled
