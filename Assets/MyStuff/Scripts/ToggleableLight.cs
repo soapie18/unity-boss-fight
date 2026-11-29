@@ -3,11 +3,11 @@ using UnityEngine;
 
 public class ToggleableLight : MonoBehaviour
 {
-    public Light lightSource;
+    [SerializeField] private Light lightSource;
     [SerializeField] private float fadeTime;
     [SerializeField] private Color defaultColour = Color.red;
     [SerializeField] private Color secondaryColor = Color.green;
-    [SerializeField]private float defaultIntensity = 0;
+    [SerializeField]private float defaultIntensity = 30;
 
     private void OnValidate()
     {

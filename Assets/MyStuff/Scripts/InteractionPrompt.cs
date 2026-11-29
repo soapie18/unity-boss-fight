@@ -37,6 +37,5 @@ public class InteractionPrompt : MonoBehaviour
         Hide();
     }
 
-    UPdate
 
 }
