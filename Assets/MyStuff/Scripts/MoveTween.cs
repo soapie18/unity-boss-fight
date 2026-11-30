@@ -42,11 +42,19 @@ public class MoveTween : MonoBehaviour
 
     public void MoveObject()
     {
-        movement = objectToMove.DOLocalMove(newPos, animationDuration);
+        if(objectToMove)
+        {
+            movement = objectToMove.DOLocalMove(newPos, animationDuration);
+        }
+        
     }
 
     public void ReturnObject()
     {
-        movement = objectToMove.DOLocalMove(defaultPos, animationDuration);
+        if (objectToMove)
+        {
+            movement = objectToMove.DOLocalMove(defaultPos, animationDuration);
+        }
+            
     }
 }
