@@ -21,7 +21,7 @@ public class SingleLinkSwitch : LinkedSwitch
             twinSwitch.ToggleOpposers += ToggleResponse;
         }
 
-        if (interactable)
+        if (!notInteractable)
         {
             Triggered += FlipState;
             Triggered += TriggerToggleOpposition;
@@ -41,7 +41,7 @@ public class SingleLinkSwitch : LinkedSwitch
             twinSwitch.ToggleOpposers -= ToggleResponse;
         }
 
-        if (interactable)
+        if (!notInteractable)
         {
             Triggered -= FlipState;
             Triggered -= TriggerToggleOpposition;

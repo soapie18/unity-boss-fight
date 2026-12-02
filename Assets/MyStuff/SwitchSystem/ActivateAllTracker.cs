@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -9,31 +10,75 @@ public class ActivateAllTracker : MonoBehaviour
     want to track when all have reached state A or all are in state B, you can decide.
     Remember to DecrementTracker() on the opposite state! */
 
-    [Tooltip("What do you want to happen when all switches have reached the same state?")]
+    [Tooltip("Triggered when all switches tracked have reached the same state")]
     public UnityEvent OnAllActive;
-    [Tooltip("The number of switches you are trying to match up to the same state. Inputting " +
-        "the wrong number might result in OnAllActive() being called at the wrong time")]
-    public int switchesToTrack = 0;
-    private int tracker = 0;
 
-    public void IncrementTracker()
+    [Header("Switches to Track")]
+    public List<LinkedSwitch> SwitchesToTrack = new();
+
+    [Tooltip("Tracking when all switches referenced are in state A")]
+    public bool trackStateA = false;
+    [Tooltip("Tracking when all switches referenced are in state B")]
+    public bool trackStateB = true;
+
+/* Ensures only one caan be true. */
+    private void OnValidate()
     {
-        tracker++;
-
-        if (tracker == switchesToTrack)
+        if (trackStateA)
         {
-            OnAllActive?.Invoke();
+            if (trackStateB)
+            {
+                trackStateA = false;
+            }
+        }
+
+        if (trackStateB)
+        {
+            if (trackStateA)
+            {
+                trackStateB = false;
+            }
         }
     }
 
-    public void DecrementTracker()
+/* Checks to see if switches are in desired state, increments a tracker if true, if tracker matches
+ array length by the end then invoke resulting event. */
+    public void CheckStatusOfSwitches()
     {
-        tracker--;
+        int tracker = 0;
+        int numOfSwitches = 0;
+
+        if (trackStateA)
+        {
+            foreach (LinkedSwitch s in SwitchesToTrack)
+            {
+                numOfSwitches++;
+
+                if(s.inStateA)
+                {
+                    tracker++;
+                }
+            }
+        }
+
+        if (trackStateB)
+        {
+            foreach (LinkedSwitch s in SwitchesToTrack)
+            {
+                numOfSwitches++;
+
+                if (!s.inStateA)
+                {
+                    tracker++;
+                }
+            }
+        }
+
+        if (numOfSwitches == tracker)
+        {
+            OnAllActive?.Invoke();
+        }
+
     }
-
-
-
-    //decrementer will make it go negative!!
-
 
 }

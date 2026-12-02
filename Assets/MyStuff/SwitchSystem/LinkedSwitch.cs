@@ -5,18 +5,25 @@ using UnityEngine.Events;
 
 public class LinkedSwitch : MonoBehaviour
 {
+    /* Do not directly add this script as a component! */
+
     /*This is invoked externally.*/
     public Action Triggered;
 
     public event Action ToggleOpposers;
 
-    private bool inStateA = false;
+    [HideInInspector]
+    public bool inStateA = false;
 
     [Header("Switch Properties")]
-    [SerializeField] protected bool interactable = false;
-    [SerializeField] protected bool startInB = false;
-    [SerializeField] protected bool onTimerForB = false;
-    [SerializeField] protected float timeSpentInB = 0;
+    [SerializeField] 
+    protected bool notInteractable = false;
+    [SerializeField] 
+    protected bool startInB = false;
+    [SerializeField] 
+    protected bool onTimerForB = false;
+    [SerializeField] 
+    protected float timeSpentInB = 0;
 
     [Header("Toggle Events")]
     public UnityEvent OnStateA;
