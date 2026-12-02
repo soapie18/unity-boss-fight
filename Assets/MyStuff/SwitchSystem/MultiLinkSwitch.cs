@@ -19,7 +19,7 @@ public class MultiLinkSwitch : LinkedSwitch
     {
         foreach (MultiLinkSwitch s in SwitchesLinkedTo)
         {
-            s.ToggleOpposers += ToggleResponse;
+            s.ToggleOpposition += ToggleResponse;
         }
 
         if (!notInteractable)
@@ -39,7 +39,7 @@ public class MultiLinkSwitch : LinkedSwitch
     {
         foreach (MultiLinkSwitch s in SwitchesLinkedTo)
         {
-            s.ToggleOpposers -= ToggleResponse;
+            s.ToggleOpposition -= ToggleResponse;
         }
 
 

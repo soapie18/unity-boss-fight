@@ -18,7 +18,7 @@ public class SingleLinkSwitch : LinkedSwitch
     {
         if (twinSwitch)
         {
-            twinSwitch.ToggleOpposers += ToggleResponse;
+            twinSwitch.ToggleOpposition += ToggleResponse;
         }
 
         if (!notInteractable)
@@ -38,7 +38,7 @@ public class SingleLinkSwitch : LinkedSwitch
     {
         if (twinSwitch)
         {
-            twinSwitch.ToggleOpposers -= ToggleResponse;
+            twinSwitch.ToggleOpposition -= ToggleResponse;
         }
 
         if (!notInteractable)

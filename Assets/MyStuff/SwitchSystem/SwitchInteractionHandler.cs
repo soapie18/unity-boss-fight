@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class SwitchInteractionHandler : Interaction
 {
-    private LinkedSwitch toggleableSwitch;
+    private Switch toggleableSwitch;
     
 
     private void Awake()
     {
-        toggleableSwitch = GetComponent<LinkedSwitch>();
+        toggleableSwitch = GetComponent<Switch>();
     }
 
     private void OnEnable()
