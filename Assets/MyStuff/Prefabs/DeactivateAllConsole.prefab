@@ -587,9 +587,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
   interactable: 1
-  startInA: 0
-  onTimer: 0
-  timeActiveFor: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -925,9 +925,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
   interactable: 1
-  startInA: 1
-  onTimer: 0
-  timeActiveFor: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -1693,9 +1693,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleLinkSwitch
   interactable: 1
-  startInA: 1
-  onTimer: 0
-  timeActiveFor: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
   OnStateA:
     m_PersistentCalls:
       m_Calls:
