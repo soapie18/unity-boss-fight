@@ -6,24 +6,29 @@ using UnityEngine.Events;
 
 public class MultiLinkSwitch : LinkedSwitch
 {
+    /* This script is a type of switch. You have control over the amount of other 
+    switches it references. Useful for environmental puzzles where things
+    react to eachother as the player interacts with individual objects.*/
+
     [Header("Switch Links")]
-    public List<MultiLinkSwitch> linkedSwitches = new();
+    public List<MultiLinkSwitch> SwitchesLinkedTo = new();
 
-
+    /* Subscribing to the delegate which can be called to trigger logic such as
+     flipping the state of a switch and also its opposers (the switches referencing it). */
     private void OnEnable()
     {
-        foreach (MultiLinkSwitch s in linkedSwitches)
+        foreach (MultiLinkSwitch s in SwitchesLinkedTo)
         {
             s.ToggleOpposers += ToggleResponse;
         }
 
         if (interactable)
         {
-            Triggered += DetermineState;
-            Triggered += TriggerToggleOpposer;
+            Triggered += FlipState;
+            Triggered += TriggerToggleOpposition;
         }
 
-        if (onTimer)
+        if (onTimerForB)
         {
             Triggered += ResetTimer;
         }
@@ -32,7 +37,7 @@ public class MultiLinkSwitch : LinkedSwitch
 
     private void OnDisable()
     {
-        foreach (MultiLinkSwitch s in linkedSwitches)
+        foreach (MultiLinkSwitch s in SwitchesLinkedTo)
         {
             s.ToggleOpposers -= ToggleResponse;
         }
@@ -40,11 +45,11 @@ public class MultiLinkSwitch : LinkedSwitch
 
         if (interactable)
         {
-            Triggered -= DetermineState;
-            Triggered -= TriggerToggleOpposer;
+            Triggered -= FlipState;
+            Triggered -= TriggerToggleOpposition;
         }
 
-        if (onTimer)
+        if (onTimerForB)
         {
             Triggered -= ResetTimer;
         }

@@ -5,7 +5,7 @@ using UnityEngine.Events;
 
 public class LinkedSwitch : MonoBehaviour
 {
-    //This is invoked externally.
+    /*This is invoked externally.*/
     public Action Triggered;
 
     public event Action ToggleOpposers;
@@ -14,51 +14,52 @@ public class LinkedSwitch : MonoBehaviour
 
     [Header("Switch Properties")]
     [SerializeField] protected bool interactable = false;
-    [SerializeField] protected bool startInA = false;
-    [SerializeField] protected bool onTimer = false;
-    [SerializeField] protected float timeActiveFor = 0;
+    [SerializeField] protected bool startInB = false;
+    [SerializeField] protected bool onTimerForB = false;
+    [SerializeField] protected float timeSpentInB = 0;
 
     [Header("Toggle Events")]
     public UnityEvent OnStateA;
     public UnityEvent OnStateB;
 
-    protected float timeLeft;
+    protected float timeLeftInB;
 
-    //Switches always start in state A.
+    /*Switches always start in state A, unless otherwise specified.*/
     void Start()
     {
-        if(startInA)
-        {
-            ActivateStateA();
-            inStateA = true;
-        }
-
-        else
+        if(startInB)
         {
             ActivateStateB();
             inStateA = false;
         }
+
+        else
+        {
+            ActivateStateA();
+            inStateA = true;
+        }
     }
 
-    //In the event of interaction with this switch, this function is called. Toggle any opposers.
-    protected void TriggerToggleOpposer()
+    /*In the event of Triggered being fired, this function is called. Toggle any opposers.*/
+    protected void TriggerToggleOpposition()
     {
         ToggleOpposers?.Invoke();
     }
 
-    // Tied to same delegate that triggers Activate() and ToggleOpposers()
+    /*Tied to Triggered delegate that triggers FlipState() and ToggleOpposers().*/
     protected void ResetTimer()
     {
-        timeLeft = timeActiveFor;
+        timeLeftInB = timeSpentInB;
     }
 
-    //This function is for when another object toggles, and how this object responds to that.
+    /*This function is for when another switch toggles, and how this object responds to that.*/
     protected void ToggleResponse()
     {
-        DetermineState();
+        FlipState();
     }
 
-    protected void DetermineState()
+    /*A switch can check its current state and flip to the opposite. Also resets timer if necessary.*/
+    protected void FlipState()
     {
         if (!inStateA)
         {
@@ -71,38 +72,40 @@ public class LinkedSwitch : MonoBehaviour
         {
             ActivateStateB();
             inStateA = false;
+
+            if(onTimerForB)
+            {
+                ResetTimer();
+            }
+
             return;
         }
         
     }
 
-    // Designer can call response behaviour in inspector using UnityEvents.
+    /*Designer can call response behaviour in inspector using UnityEvents.*/
     protected void ActivateStateA()
     {
         OnStateA?.Invoke();
-
     }
 
     protected void ActivateStateB()
     {
-
         OnStateB?.Invoke();
-
     }
 
-    // Cooldown for timed switches to be able to turn themselves back off.
+    /*Cooldown for timed switches to be able to turn themselves back to state A.*/
     private void Update()
     {
-        if (inStateA && onTimer)
+        if (onTimerForB && !inStateA)
         {
-            timeLeft -= Time.deltaTime;
+            timeLeftInB -= Time.deltaTime;
 
-            if (timeLeft <= 0)
+            if (timeLeftInB <= 0)
             {
-                inStateA = false;
-                ActivateStateB();
+                FlipState();
+                TriggerToggleOpposition();
             }
         }
-
     }
 }
