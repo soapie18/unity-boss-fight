@@ -9,6 +9,11 @@ public class ControlledToggleSwitch : Switch
 
     private bool isActive = false;
 
+    public bool GetIsActive()
+    {
+        return isActive;
+    }
+
     [Header("Switch Properties")]
 
     [Tooltip("Should this switch start active - will call OnActivate on Start")]
@@ -28,7 +33,6 @@ public class ControlledToggleSwitch : Switch
     public List<ControlledToggleSwitch> SwitchesLinkedTo = new();
 
     private float timeLeftActive;
-
 
     private void OnValidate()
     {

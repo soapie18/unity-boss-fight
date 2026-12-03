@@ -7,8 +7,12 @@ public class FreeToggleSwitch : Switch
 {
     public event Action ToggleOpposition;
 
-    [HideInInspector]
-    public bool inStateA = false;
+    private bool inStateA = false;
+
+    public bool GetInStateA()
+    {
+        return inStateA;
+    }
 
     [Header("Switch Properties")]
     [SerializeField]
