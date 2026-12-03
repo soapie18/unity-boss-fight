@@ -22,11 +22,9 @@ public class MultiLinkSwitch : LinkedSwitch
             s.ToggleOpposition += ToggleResponse;
         }
 
-        if (!notInteractable)
-        {
-            Triggered += FlipState;
-            Triggered += TriggerToggleOpposition;
-        }
+        Triggered += FlipState;
+        Triggered += TriggerToggleOpposition;
+
 
         if (onTimerForB)
         {
@@ -42,12 +40,8 @@ public class MultiLinkSwitch : LinkedSwitch
             s.ToggleOpposition -= ToggleResponse;
         }
 
-
-        if (!notInteractable)
-        {
-            Triggered -= FlipState;
-            Triggered -= TriggerToggleOpposition;
-        }
+        Triggered -= FlipState;
+        Triggered -= TriggerToggleOpposition;
 
         if (onTimerForB)
         {

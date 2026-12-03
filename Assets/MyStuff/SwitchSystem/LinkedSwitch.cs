@@ -9,12 +9,13 @@ public class LinkedSwitch : Switch
 
     public event Action ToggleOpposition;
 
+    public event Action OnInteractableChanged;
+
     [HideInInspector]
     public bool inStateA = false;
 
     [Header("Switch Properties")]
-    [SerializeField] 
-    protected bool notInteractable = false;
+    public bool notInteractable = false;
     [SerializeField] 
     protected bool startInB = false;
     [SerializeField] 
@@ -96,6 +97,18 @@ public class LinkedSwitch : Switch
     protected void ActivateStateB()
     {
         OnStateB?.Invoke();
+    }
+
+    public void SetInteractableStatusToTrue()
+    {
+        notInteractable = false; 
+        OnInteractableChanged?.Invoke();
+    }
+
+    public void SetInteractableStatusToFalse()
+    {
+        notInteractable = true;
+        OnInteractableChanged?.Invoke();    
     }
 
     /* Cooldown for timed switches to be able to turn themselves back to state A */
