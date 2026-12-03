@@ -1,5 +1,6 @@
 using DG.Tweening;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class MoveTween : MonoBehaviour
 {
@@ -17,17 +18,9 @@ public class MoveTween : MonoBehaviour
 
     void Awake()
     {
-        if(objectToMove == null)
-        {
-            Debug.Log("Warning: Null reference for ObjectToMove in MoveTween: " + this + " so unable to function");
-        }
-        else
-        {
-            defaultPos = objectToMove.localPosition;
-            newPos = defaultPos;
-            DetermineAxis();
-        }
-            
+        defaultPos = objectToMove.localPosition;
+        newPos = defaultPos;
+        DetermineAxis();
     }
 
 
