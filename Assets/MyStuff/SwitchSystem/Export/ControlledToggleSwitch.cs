@@ -84,7 +84,7 @@ public class ControlledToggleSwitch : Switch
             s.SwitchOthersOff += ToggleResponse;
         }
 
-        Triggered += Activate;
+        Triggered += DecideState;
         Triggered += TriggerToggleOpposition;
 
         if (onTimerWhileActive)
@@ -103,7 +103,7 @@ public class ControlledToggleSwitch : Switch
             s.SwitchOthersOff -= ToggleResponse;
         }
 
-        Triggered -= Activate;
+        Triggered -= DecideState;
         Triggered -= TriggerToggleOpposition;
 
 
@@ -132,7 +132,7 @@ public class ControlledToggleSwitch : Switch
     {
         Debug.Log(this + " I got toggled");
 
-        if (this.isActive)
+        if (isActive)
         {
             isActive = false;
 
@@ -167,8 +167,6 @@ public class ControlledToggleSwitch : Switch
         NullCheckSwitches();
 
         OnDeactivate?.Invoke();
-
-        isActive = false;
 
         if (onTimerWhileActive)
         {

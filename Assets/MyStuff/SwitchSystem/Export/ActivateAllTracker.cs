@@ -30,16 +30,18 @@ public class ActivateAllTracker : MonoBehaviour
                 return;
             }
 
-            numOfSwitches++;
-
             if (s.GetIsActive())
             {
+
                 tracker++;
             }
+
+            numOfSwitches = SwitchesToTrack.Count;
         }
 
-        if (numOfSwitches == tracker && numOfSwitches != 0)
+        if (numOfSwitches == tracker && numOfSwitches > 0)
         {
+            Debug.Log("Invoking event");
             OnAllActive?.Invoke();
         }
 

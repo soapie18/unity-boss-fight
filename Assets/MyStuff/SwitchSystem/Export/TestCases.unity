@@ -804,7 +804,7 @@ GameObject:
   - component: {fileID: 229616982}
   - component: {fileID: 229616981}
   m_Layer: 0
-  m_Name: ControlledToggleButtons
+  m_Name: ControlledToggleButtons3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -823,7 +823,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlledToggleSwitch
   notInteractable: 0
-  startActive: 0
+  startActive: 1
   onTimerWhileActive: 0
   timeActiveFor: 0
   OnActivate:
@@ -868,19 +868,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  SwitchesLinkedTo: []
+  SwitchesLinkedTo:
+  - {fileID: 561776003}
 --- !u!65 &229616982
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2434,7 +2423,7 @@ GameObject:
   - component: {fileID: 561776004}
   - component: {fileID: 561776003}
   m_Layer: 0
-  m_Name: ControlledToggleButtons
+  m_Name: ControlledToggleButtons1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2489,18 +2478,6 @@ MonoBehaviour:
       - m_Target: {fileID: 1372182499}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColourToDefault
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4881,7 +4858,7 @@ GameObject:
   - component: {fileID: 1558083860}
   - component: {fileID: 1558083859}
   m_Layer: 0
-  m_Name: ControlledToggleButtons
+  m_Name: ControlledToggleButtons2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4936,18 +4913,6 @@ MonoBehaviour:
       - m_Target: {fileID: 1538666989}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColourToDefault
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
