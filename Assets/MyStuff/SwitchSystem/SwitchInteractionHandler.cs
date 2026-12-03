@@ -1,20 +1,24 @@
-using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class SwitchInteractionHandler : Interaction
 {
-    /* NOTE - Currently will only work with LinkedSwitch types! */
+    private Switch toggleableSwitch;
+    private bool interactAvailable = true;
 
-    private LinkedSwitch toggleableSwitch;
-    private bool interactAvailable = false;
+    public UnityEvent OnInteractUnavailable;
 
     private void Awake()
     {
-        toggleableSwitch = GetComponent<LinkedSwitch>();
+        toggleableSwitch = GetComponent<Switch>();
 
+    }
+
+    private void Start()
+    {
         if (toggleableSwitch != null)
         {
-            interactAvailable = toggleableSwitch.notInteractable;
+            UpdateInteractAvailable();
         }
         else
         {
@@ -48,7 +52,7 @@ public class SwitchInteractionHandler : Interaction
 
     private void CheckInteractionComplete(GameObject instigator, InteractionPhase phase, float arg3)
     {
-        if (phase == InteractionPhase.COMPLETED && interactAvailable)
+        if (phase == InteractionPhase.COMPLETED)
         {
             TriggerInteractionOccurred(instigator);
         }
@@ -67,7 +71,15 @@ public class SwitchInteractionHandler : Interaction
 
     private void TriggerInteractionOccurred(GameObject instigator)
     {
-        toggleableSwitch.Triggered?.Invoke();
+        if(interactAvailable)
+        {
+            toggleableSwitch.Triggered?.Invoke();
+        }
+        else
+        {
+            Debug.Log("Switch currently uninteractable! " + this);
+            OnInteractUnavailable?.Invoke(); 
+        }
     }
 
 }

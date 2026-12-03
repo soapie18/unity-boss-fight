@@ -7,4 +7,20 @@ public class Switch : MonoBehaviour
 
     /*This is invoked externally.*/
     public Action Triggered;
+
+    public event Action OnInteractableChanged;
+
+    public bool notInteractable = false;
+
+    public void SetInteractableStatusToTrue()
+    {
+        notInteractable = false;
+        OnInteractableChanged?.Invoke();
+    }
+
+    public void SetInteractableStatusToFalse()
+    {
+        notInteractable = true;
+        OnInteractableChanged?.Invoke();
+    }
 }

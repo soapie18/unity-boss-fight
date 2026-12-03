@@ -10,8 +10,6 @@ public class MultiLinkSwitch : LinkedSwitch
     switches it references. Useful for environmental puzzles where things
     react to eachother as the player interacts with individual objects.*/
 
-    [Header("Switch Links")]
-    public List<MultiLinkSwitch> SwitchesLinkedTo = new();
 
     /* Subscribing to the delegate which can be called to trigger logic such as
      flipping the state of a switch and also its opposers (the switches referencing it). */

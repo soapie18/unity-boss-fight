@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -9,13 +10,11 @@ public class LinkedSwitch : Switch
 
     public event Action ToggleOpposition;
 
-    public event Action OnInteractableChanged;
 
     [HideInInspector]
     public bool inStateA = false;
 
     [Header("Switch Properties")]
-    public bool notInteractable = false;
     [SerializeField] 
     protected bool startInB = false;
     [SerializeField] 
@@ -28,6 +27,46 @@ public class LinkedSwitch : Switch
     public UnityEvent OnStateB;
 
     protected float timeLeftInB;
+
+    [Header("Switch Links")]
+    public List<MultiLinkSwitch> SwitchesLinkedTo = new();
+
+    /* Subscribing to the delegate which can be called to trigger logic such as
+     flipping the state of a switch and also its opposers (the switches referencing it). */
+    private void OnEnable()
+    {
+        foreach (MultiLinkSwitch s in SwitchesLinkedTo)
+        {
+            s.ToggleOpposition += ToggleResponse;
+        }
+
+        Triggered += FlipState;
+        Triggered += TriggerToggleOpposition;
+
+
+        if (onTimerForB)
+        {
+            Triggered += ResetTimer;
+        }
+
+    }
+
+    private void OnDisable()
+    {
+        foreach (MultiLinkSwitch s in SwitchesLinkedTo)
+        {
+            s.ToggleOpposition -= ToggleResponse;
+        }
+
+        Triggered -= FlipState;
+        Triggered -= TriggerToggleOpposition;
+
+        if (onTimerForB)
+        {
+            Triggered -= ResetTimer;
+        }
+
+    }
 
     /* Switches always start in state A, unless otherwise specified */
     void Start()
@@ -99,17 +138,6 @@ public class LinkedSwitch : Switch
         OnStateB?.Invoke();
     }
 
-    public void SetInteractableStatusToTrue()
-    {
-        notInteractable = false; 
-        OnInteractableChanged?.Invoke();
-    }
-
-    public void SetInteractableStatusToFalse()
-    {
-        notInteractable = true;
-        OnInteractableChanged?.Invoke();    
-    }
 
     /* Cooldown for timed switches to be able to turn themselves back to state A */
     private void Update()
