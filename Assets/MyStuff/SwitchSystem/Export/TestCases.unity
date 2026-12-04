@@ -802,7 +802,7 @@ GameObject:
   - component: {fileID: 229616984}
   - component: {fileID: 229616983}
   - component: {fileID: 229616982}
-  - component: {fileID: 229616981}
+  - component: {fileID: 229616988}
   m_Layer: 0
   m_Name: ControlledToggleButtons3
   m_TagString: Untagged
@@ -810,66 +810,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &229616981
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 229616980}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ed73888ece76734d9dab517eb09a73c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ControlledToggleSwitch
-  notInteractable: 0
-  startActive: 1
-  onTimerWhileActive: 0
-  timeActiveFor: 0
-  OnActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 157327189}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColour
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 157327189}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColourToDefault
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  SwitchesLinkedTo:
-  - {fileID: 561776003}
 --- !u!65 &229616982
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1008,6 +948,53 @@ Transform:
   - {fileID: 2071929402}
   m_Father: {fileID: 1309231178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &229616988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 229616980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 157327189}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColourToDefault
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 157327189}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColour
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo: []
 --- !u!1 &245915382
 GameObject:
   m_ObjectHideFlags: 0
@@ -2421,7 +2408,7 @@ GameObject:
   - component: {fileID: 561776006}
   - component: {fileID: 561776005}
   - component: {fileID: 561776004}
-  - component: {fileID: 561776003}
+  - component: {fileID: 561776010}
   m_Layer: 0
   m_Name: ControlledToggleButtons1
   m_TagString: Untagged
@@ -2429,66 +2416,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &561776003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 561776002}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ed73888ece76734d9dab517eb09a73c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ControlledToggleSwitch
-  notInteractable: 0
-  startActive: 0
-  onTimerWhileActive: 0
-  timeActiveFor: 0
-  OnActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1372182499}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColour
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1372182499}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColourToDefault
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  SwitchesLinkedTo:
-  - {fileID: 1558083859}
 --- !u!65 &561776004
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2627,6 +2554,54 @@ Transform:
   - {fileID: 171536742}
   m_Father: {fileID: 1309231178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &561776010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 561776002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1372182499}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColourToDefault
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1372182499}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColour
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 1558083866}
 --- !u!1 &563253731
 GameObject:
   m_ObjectHideFlags: 0
@@ -4856,7 +4831,7 @@ GameObject:
   - component: {fileID: 1558083862}
   - component: {fileID: 1558083861}
   - component: {fileID: 1558083860}
-  - component: {fileID: 1558083859}
+  - component: {fileID: 1558083866}
   m_Layer: 0
   m_Name: ControlledToggleButtons2
   m_TagString: Untagged
@@ -4864,66 +4839,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1558083859
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1558083858}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ed73888ece76734d9dab517eb09a73c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ControlledToggleSwitch
-  notInteractable: 0
-  startActive: 0
-  onTimerWhileActive: 0
-  timeActiveFor: 0
-  OnActivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1538666989}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColour
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1997413430}
-        m_TargetAssemblyTypeName: ActivateAllTracker, Assembly-CSharp
-        m_MethodName: CheckStatusOfSwitches
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnDeactivate:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1538666989}
-        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
-        m_MethodName: ChangeLightColourToDefault
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  SwitchesLinkedTo:
-  - {fileID: 229616981}
 --- !u!65 &1558083860
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5062,6 +4977,54 @@ Transform:
   - {fileID: 980318402}
   m_Father: {fileID: 1309231178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1558083866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558083858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 0
+  startInB: 0
+  onTimerForB: 0
+  timeSpentInB: 0
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1538666989}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColourToDefault
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1538666989}
+        m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
+        m_MethodName: ChangeLightColour
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 229616988}
 --- !u!1 &1581746081
 GameObject:
   m_ObjectHideFlags: 0
@@ -6048,9 +6011,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1997413428}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c4dac8b4abd5d141822fa7c3920c077, type: 3}
+  m_Script: {fileID: 11500000, guid: e878ce534ac0b624295bc7fc35be60de, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ActivateAllTracker
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleStateTracker
   OnAllActive:
     m_PersistentCalls:
       m_Calls:
@@ -6066,10 +6029,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  SwitchesToTrack:
-  - {fileID: 561776003}
-  - {fileID: 1558083859}
-  - {fileID: 229616981}
+  SwitchesToTrack: []
+  trackStateA: 0
+  trackStateB: 1
 --- !u!43 &2063470668
 Mesh:
   m_ObjectHideFlags: 0

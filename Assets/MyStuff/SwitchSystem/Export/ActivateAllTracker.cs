@@ -30,7 +30,7 @@ public class ActivateAllTracker : MonoBehaviour
                 return;
             }
 
-            if (s.GetIsActive())
+            if (!s.GetIsActive())
             {
 
                 tracker++;

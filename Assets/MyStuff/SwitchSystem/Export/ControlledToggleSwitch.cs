@@ -84,7 +84,7 @@ public class ControlledToggleSwitch : Switch
             s.SwitchOthersOff += ToggleResponse;
         }
 
-        Triggered += DecideState;
+        Triggered += Activate;
         Triggered += TriggerToggleOpposition;
 
         if (onTimerWhileActive)
@@ -103,7 +103,7 @@ public class ControlledToggleSwitch : Switch
             s.SwitchOthersOff -= ToggleResponse;
         }
 
-        Triggered -= DecideState;
+        Triggered -= Activate;
         Triggered -= TriggerToggleOpposition;
 
 
