@@ -8,25 +8,33 @@ public class FreeToggleSwitch : Switch
     public event Action ToggleOpposition;
 
     private bool inStateA = false;
+    private bool reachedStateB = false;
 
-    public bool GetInStateA()
+    public bool GetInStateB()
     {
-        return inStateA;
+        return reachedStateB; 
     }
 
     [Header("Switch Properties")]
     [SerializeField]
-    protected bool startInB = false;
+    private bool startInB = false;
     [SerializeField]
-    protected bool onTimerForB = false;
+    private bool onTimerForB = false;
     [SerializeField]
-    protected float timeSpentInB = 0;
+    private float timeSpentInB = 0;
+    [SerializeField]
+    [Tooltip ("Does this switch need to notify a tracker when it reaches state B?")]
+    private bool tracked = false;
+    [SerializeField]
+    [Tooltip ("Reference to tracker in scene required only if tracked == true")]
+    private FreeToggleStateTracker tracker;
+    
 
     [Header("Toggle Events")]
     public UnityEvent OnStateA;
     public UnityEvent OnStateB;
 
-    protected float timeLeftInB;
+    private float timeLeftInB;
 
     [Header("Switch Links")]
     public List<FreeToggleSwitch> SwitchesLinkedTo = new();
@@ -42,7 +50,7 @@ public class FreeToggleSwitch : Switch
         {
             if(s == null)
             {
-                Debug.Log("Warning: Did not bind to event of a switch linked to in switch: " + this + " due to null reference being found in list");
+                Debug.Log("Warning: Could not bind to event of a switch linked to in switch: " + this + " due to null reference being found in list");
             }
             else
             {
@@ -99,6 +107,18 @@ public class FreeToggleSwitch : Switch
         }
     }
 
+    private void Awake()
+    {
+        if (tracked && tracker != null)
+        {
+            tracker.AddToSwitchesToTrack(this);
+        }
+        if (tracked && tracker == null)
+        {
+            Debug.Log("Warning: Property 'tracked' on switch: " + this + " is enabled but there is no reference to a tracker found.");
+        }
+    }
+
     /* Switches always start in state A, unless otherwise specified */
     void Start()
     {
@@ -106,6 +126,8 @@ public class FreeToggleSwitch : Switch
         {
             ActivateStateB();
             inStateA = false;
+
+            reachedStateB = true;
         }
 
         else
@@ -136,7 +158,6 @@ public class FreeToggleSwitch : Switch
     /* A switch can check its current state and flip to the opposite. Also resets timer if necessary */
     protected void FlipState()
     {
-        NullCheckSwitches();
 
         if (!inStateA)
         {
@@ -146,7 +167,7 @@ public class FreeToggleSwitch : Switch
             return;
         }
 
-        if (inStateA)
+        else
         {
             ActivateStateB();
             inStateA = false;
@@ -159,17 +180,35 @@ public class FreeToggleSwitch : Switch
             return;
         }
 
+        
     }
 
     /* Designer can call response behaviour in inspector using UnityEvents */
     protected void ActivateStateA()
     {
         OnStateA?.Invoke();
+
+        reachedStateB = false;
     }
 
     protected void ActivateStateB()
     {
         OnStateB?.Invoke();
+
+        reachedStateB = true;
+
+        if (tracked)
+        {
+            if(tracker == null)
+            {
+                Debug.Log("Warning: Property 'tracked' on switch: " + this + " is enabled but there is no reference to a tracker found.");
+            }
+            else
+            {
+                tracker.CheckStatusOfSwitches();
+            }
+                
+        }
     }
 
 

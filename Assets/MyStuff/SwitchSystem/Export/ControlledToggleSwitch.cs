@@ -7,11 +7,12 @@ public class ControlledToggleSwitch : Switch
 {
     public event Action SwitchOthersOff;
 
-    private bool isActive = false;
+    private bool activeState = false;
+    private bool reachedActive = false;
 
     public bool GetIsActive()
     {
-        return isActive;
+        return reachedActive;
     }
 
     [Header("Switch Properties")]
@@ -118,12 +119,12 @@ public class ControlledToggleSwitch : Switch
         if (startActive)
         {
             Activate();
-            isActive = true;
+            activeState = true;
         }
         else
         {
             Deactivate();
-            isActive = false;
+            activeState = false;
         }
     }
 
@@ -132,9 +133,9 @@ public class ControlledToggleSwitch : Switch
     {
         Debug.Log(this + " I got toggled");
 
-        if (isActive)
+        if (activeState)
         {
-            isActive = false;
+            activeState = false;
 
             Deactivate();
         }
@@ -148,10 +149,10 @@ public class ControlledToggleSwitch : Switch
 
     private void TriggerToggleOpposition()
     {
-        if (!isActive)
+        if (!activeState)
         {
             SwitchOthersOff?.Invoke();
-            isActive = true;
+            activeState = true;
         }
     }
 
@@ -176,14 +177,14 @@ public class ControlledToggleSwitch : Switch
 
     private void Update()
     {
-        if (onTimerWhileActive && isActive)
+        if (onTimerWhileActive && activeState)
         {
             timeLeftActive -= Time.deltaTime;
 
             if(timeLeftActive <= 0)
             {
                 Deactivate();
-                isActive = false;
+                activeState = false;
             }
         }
     }

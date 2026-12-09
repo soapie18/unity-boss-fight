@@ -255,6 +255,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &47372286
 GameObject:
   m_ObjectHideFlags: 0
@@ -391,6 +394,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &62002301
 GameObject:
   m_ObjectHideFlags: 0
@@ -2818,6 +2824,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1767536431}
 --- !u!65 &222246391
 BoxCollider:
@@ -3467,6 +3474,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1387079162}
 --- !u!1 &377437059
 GameObject:
@@ -5307,6 +5315,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1624634329}
 --- !u!4 &665213588
 Transform:
@@ -5527,6 +5536,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &723130735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6328,7 +6340,6 @@ GameObject:
   - component: {fileID: 1004854916}
   - component: {fileID: 1004854915}
   - component: {fileID: 1004854920}
-  - component: {fileID: 1004854919}
   - component: {fileID: 1004854921}
   m_Layer: 0
   m_Name: 2 - cycle
@@ -6430,54 +6441,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1004854919
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1004854913}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c1fbcbb0d71313409174e1fa7faad94, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MultiLinkSwitch
-  notInteractable: 0
-  inStateA: 0
-  startInB: 0
-  onTimerForB: 0
-  timeSpentInB: 0
-  OnStateA:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1004854920}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: ReturnObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  OnStateB:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1004854920}
-        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
-        m_MethodName: MoveObject
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  SwitchesLinkedTo: []
 --- !u!114 &1004854920
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6513,6 +6476,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &1055025910
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6961,6 +6927,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1944399163}
 --- !u!65 &1129250698
 BoxCollider:
@@ -7916,6 +7883,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 0}
 --- !u!114 &1296069360
 MonoBehaviour:
@@ -8314,6 +8282,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1296069359}
 --- !u!114 &1387079163
 MonoBehaviour:
@@ -8831,6 +8800,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 665213587}
 --- !u!4 &1624634330
 Transform:
@@ -9046,6 +9016,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1726174620 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7104856239389809885, guid: e6926cdf018a32743bf3689f64af1ae3,
@@ -9524,6 +9497,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1767536430
 GameObject:
   m_ObjectHideFlags: 0
@@ -9566,6 +9542,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 222246390}
 --- !u!65 &1767536432
 BoxCollider:
@@ -9623,6 +9600,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1790525299
 GameObject:
   m_ObjectHideFlags: 0
@@ -10546,6 +10526,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls: []
+  SwitchesLinkedTo: []
   twinSwitch: {fileID: 1129250697}
 --- !u!65 &1944399164
 BoxCollider:
@@ -11186,6 +11167,9 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!65 &1986696856
 BoxCollider:
   m_ObjectHideFlags: 0

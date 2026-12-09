@@ -6,88 +6,50 @@ public class FreeToggleStateTracker : MonoBehaviour
 {
     /* This is a simple script for scenarios when you might want all switches to reach the
     same state, like a switchboard puzzle, and something to happen as a result. Use the 
-    CheckStatusOfSwitches() function each time the desired state to track's UnityEvent is 
-    invoked on each switch you want to track to keep checks up to date */
+    CheckStatusOfSwitches() function each time the state B event is invoked on each switch! */
 
     [Tooltip("Triggered when all switches tracked have reached the same state")]
-    public UnityEvent OnAllActive;
+    public UnityEvent OnAllInStateB;
 
     [Header("Switches to Track")]
-    public List<FreeToggleSwitch> SwitchesToTrack = new();
+    private List<FreeToggleSwitch> SwitchesToTrack = new();
 
-    [Tooltip("Tracking when all switches referenced are in state A")]
-    public bool trackStateA = false;
-    [Tooltip("Tracking when all switches referenced are in state B")]
-    public bool trackStateB = true;
 
-    /* Ensures only one caan be true. */
-    private void OnValidate()
+    public void AddToSwitchesToTrack(FreeToggleSwitch switchToAdd)
     {
-        if (trackStateA)
-        {
-            if (trackStateB)
-            {
-                trackStateA = false;
-            }
-        }
-
-        if (trackStateB)
-        {
-            if (trackStateA)
-            {
-                trackStateB = false;
-            }
-        }
+        SwitchesToTrack.Add(switchToAdd);
     }
+
 
     /* Checks to see if switches are in desired state, increments a tracker if true, if tracker matches
      number of valid switches by the end then invoke resulting event. */
     public void CheckStatusOfSwitches()
     {
+        int switchesToCount = 0;
         int tracker = 0;
-        int numOfSwitches = 0;
 
-        if (trackStateA)
+        foreach (FreeToggleSwitch s in SwitchesToTrack)
         {
-            foreach (FreeToggleSwitch s in SwitchesToTrack)
+            if(s == null)
             {
-                if (s == null)
-                {
-                    Debug.Log("Warning: found null element in list of tracked switches in tracker: " + this + " Unable to track state.");
-                    return;
-                }
+                Debug.Log("Warning: Null switch reference found in list SwitchesToTrack on tracker: " + this);
+                continue;
+            }
 
-                numOfSwitches++;
+            switchesToCount++;
 
-                if (s.GetInStateA())
-                {
-                    tracker++;
-                }
+            if (s.GetInStateB())
+            {
+                tracker++;
             }
         }
 
-        if (trackStateB)
+        Debug.Log("tracker = " + tracker + " switches counted = " + switchesToCount);
+
+        if (tracker == switchesToCount)
         {
-            foreach (FreeToggleSwitch s in SwitchesToTrack)
-            {
-                if (s == null)
-                {
-                    Debug.Log("Warning: found null element in list of tracked switches in tracker: " + this + " Unable to track state.");
-                    return;
-                }
-
-                numOfSwitches++;
-
-                if (!s.GetInStateA())
-                {
-                    tracker++;
-                }
-            }
-        }
-
-        if (numOfSwitches == tracker && numOfSwitches != 0)
-        {
-            OnAllActive?.Invoke();
+            Debug.Log("All found to be in state B");
+            OnAllInStateB?.Invoke();
         }
 
     }

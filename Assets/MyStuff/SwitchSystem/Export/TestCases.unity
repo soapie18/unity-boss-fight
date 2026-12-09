@@ -439,7 +439,7 @@ GameObject:
   - component: {fileID: 157327191}
   - component: {fileID: 157327189}
   m_Layer: 0
-  m_Name: Point Light (2)
+  m_Name: Point Light3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -964,6 +964,8 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 1
+  tracker: {fileID: 1997413430}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -1824,12 +1826,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 245915382}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -72.51789, y: 2.5578816, z: -7.9713907}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 8.482109, y: 2.5578816, z: -7.9713907}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1309231178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &310785965
 GameObject:
@@ -1912,6 +1914,8 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -2253,6 +2257,8 @@ MonoBehaviour:
   startInB: 1
   onTimerForB: 1
   timeSpentInB: 5
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -2410,7 +2416,7 @@ GameObject:
   - component: {fileID: 561776004}
   - component: {fileID: 561776010}
   m_Layer: 0
-  m_Name: ControlledToggleButtons1
+  m_Name: ControlledToggleButton1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2570,10 +2576,12 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 1
+  tracker: {fileID: 1997413430}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1372182499}
+      - m_Target: {fileID: 1538666989}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColourToDefault
         m_Mode: 1
@@ -2588,7 +2596,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1372182499}
+      - m_Target: {fileID: 1538666989}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColour
         m_Mode: 1
@@ -2622,7 +2630,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &563253732
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3698,7 +3706,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1182906638
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4525,6 +4533,7 @@ Transform:
   - {fileID: 229616987}
   - {fileID: 1687592847}
   - {fileID: 1997413429}
+  - {fileID: 245915388}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1372182498
@@ -4540,7 +4549,7 @@ GameObject:
   - component: {fileID: 1372182501}
   - component: {fileID: 1372182499}
   m_Layer: 0
-  m_Name: Point Light
+  m_Name: Point Light2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4685,7 +4694,7 @@ GameObject:
   - component: {fileID: 1538666991}
   - component: {fileID: 1538666989}
   m_Layer: 0
-  m_Name: Point Light (1)
+  m_Name: Point Light1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4993,10 +5002,12 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 1
+  tracker: {fileID: 1997413430}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1538666989}
+      - m_Target: {fileID: 1372182499}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColourToDefault
         m_Mode: 1
@@ -5011,7 +5022,7 @@ MonoBehaviour:
   OnStateB:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1538666989}
+      - m_Target: {fileID: 1372182499}
         m_TargetAssemblyTypeName: ToggleableLight, Assembly-CSharp
         m_MethodName: ChangeLightColour
         m_Mode: 1
@@ -5062,6 +5073,8 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 1
   timeSpentInB: 3
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -5502,7 +5515,7 @@ PrefabInstance:
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -71.65
+      value: -76.16
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -5512,7 +5525,7 @@ PrefabInstance:
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.06
+      value: -3.49
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -5592,6 +5605,8 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 1
   timeSpentInB: 5
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -5859,6 +5874,8 @@ MonoBehaviour:
   startInB: 1
   onTimerForB: 1
   timeSpentInB: 5
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -6014,7 +6031,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e878ce534ac0b624295bc7fc35be60de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FreeToggleStateTracker
-  OnAllActive:
+  OnAllInStateB:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1261402385}
@@ -6029,9 +6046,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  SwitchesToTrack: []
-  trackStateA: 0
-  trackStateB: 1
 --- !u!43 &2063470668
 Mesh:
   m_ObjectHideFlags: 0
@@ -7000,6 +7014,8 @@ MonoBehaviour:
   startInB: 1
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -7030,8 +7046,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  SwitchesLinkedTo:
-  - {fileID: 5964465252846904112}
+  SwitchesLinkedTo: []
 --- !u!64 &2119202783
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -7350,6 +7365,8 @@ MonoBehaviour:
   startInB: 0
   onTimerForB: 0
   timeSpentInB: 0
+  tracked: 0
+  tracker: {fileID: 0}
   OnStateA:
     m_PersistentCalls:
       m_Calls:
@@ -7434,4 +7451,3 @@ SceneRoots:
   - {fileID: 1182906643}
   - {fileID: 563253737}
   - {fileID: 1808155275}
-  - {fileID: 245915388}
