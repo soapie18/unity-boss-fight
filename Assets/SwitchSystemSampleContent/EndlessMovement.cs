@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 
 
-public class EndlessMovement : MonoBehaviour, ISpawnable
+public class EndlessMovement : MonoBehaviour
 {
     [SerializeField] private Transform objectToMove;
     public float movementSpeed;
@@ -17,6 +17,11 @@ public class EndlessMovement : MonoBehaviour, ISpawnable
     private void Awake()
     {
         ChooseAxis(axisOfMovement);
+
+        if(objectToMove == null)
+        {
+            Debug.Log("Warning: ObjectToMove is null in EndlessMovement component : " + this);
+        }
     }
 
     public void ChooseAxis(EAxisOfMovement axis)
@@ -42,7 +47,7 @@ public class EndlessMovement : MonoBehaviour, ISpawnable
 
     void Update()
     {
-        if(spawner)
+        if(spawner != null)
         {
             objectToMove.Translate(spawner.direction * Time.deltaTime, Space.Self);
         }
@@ -53,16 +58,4 @@ public class EndlessMovement : MonoBehaviour, ISpawnable
         }
             
     }
-
-    public void OnToggleOfSpawner()
-    {
-        FlipDirection();
-    }
-
-    public void OnToggleOfSpawnerAlt()
-    {
-        return;
-    }
-
-
 }
