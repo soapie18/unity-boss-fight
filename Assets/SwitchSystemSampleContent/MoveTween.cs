@@ -18,9 +18,17 @@ public class MoveTween : MonoBehaviour
 
     void Awake()
     {
-        defaultPos = objectToMove.localPosition;
-        newPos = defaultPos;
-        DetermineAxis();
+        if(objectToMove)
+        {
+            defaultPos = objectToMove.localPosition;
+            newPos = defaultPos;
+            DetermineAxis();
+        }
+        else
+        {
+            Debug.Log("Warning: ObjectToMove in MoveTween : " + this + " is not set.");
+        }
+        
     }
 
 

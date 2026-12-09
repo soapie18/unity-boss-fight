@@ -2630,7 +2630,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!64 &563253732
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3706,7 +3706,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!64 &1182906638
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4188,7 +4188,7 @@ GameObject:
   - component: {fileID: 1309231174}
   - component: {fileID: 1309231173}
   m_Layer: 0
-  m_Name: Example
+  m_Name: TrackerExample
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
