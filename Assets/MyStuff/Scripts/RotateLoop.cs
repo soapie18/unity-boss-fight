@@ -12,10 +12,10 @@ public class RotateLoop : MonoBehaviour
 
     [Header("Animation Details")]
 
-    [Tooltip("AUTO only! The rate of rotation for auto modes")][SerializeField] private float cycleLength;
+    [Tooltip("AUTO only! The rate of rotation for auto modes")][SerializeField] private float loopCycleLength;
     [Tooltip("MANUAL only! Should be equal to Speed Of Rotation on any other manually rotating object this one may be linked with," +
         "if sync is desired.")][SerializeField] private float manualRotationRate;
-    [Tooltip("For BACK_FORTH types")][SerializeField] private float rotationDistance;
+    [Tooltip("For BACK_FORTH types")][SerializeField] private float backForthRotationDistance;
     private Tween rotationTween;
     private Vector3 defaultLocation;
 
@@ -68,7 +68,7 @@ public class RotateLoop : MonoBehaviour
         AllowControl();
     }
 
-    private void AllowControl()
+    public void AllowControl()
     {
         if (rotationMode != ERotationMode.MANUAL)
         {
@@ -78,11 +78,11 @@ public class RotateLoop : MonoBehaviour
         if (controller)
         {
             controller.Enabled = true;
-            controller.OnPercentChanged += RotateObjectManually;
+            controller.OnLongInteraction += RotateObjectManually;
         }
     }
 
-    private void DisableControl()
+    public void DisableControl()
     {
         if (rotationMode != ERotationMode.MANUAL)
         {
@@ -92,7 +92,7 @@ public class RotateLoop : MonoBehaviour
         if (controller)
         {
             controller.Enabled = false;
-            controller.OnPercentChanged -= RotateObjectManually;
+            controller.OnLongInteraction -= RotateObjectManually;
         }
     }
 
@@ -101,7 +101,7 @@ public class RotateLoop : MonoBehaviour
     {
         if (objectToRotate)
         {
-            rotationTween = objectToRotate.DORotate(new Vector3(0, defaultLocation.y + rotationDistance, 0), cycleLength).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
+            rotationTween = objectToRotate.DORotate(new Vector3(0, defaultLocation.y + backForthRotationDistance, 0), loopCycleLength).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
         }
     }
 
@@ -109,12 +109,21 @@ public class RotateLoop : MonoBehaviour
     {
         if (objectToRotate)
         {
-            rotationTween = objectToRotate.DORotate(new Vector3(0, 360, 0), cycleLength, RotateMode.FastBeyond360).SetEase(Ease.Linear).SetLoops(-1, LoopType.Restart);
+            rotationTween = objectToRotate.DORotate(new Vector3(0, 360, 0), loopCycleLength, RotateMode.FastBeyond360).SetEase(Ease.Linear).SetLoops(-1, LoopType.Restart);
         }
     }
 
-    private void RotateObjectManually(float delta)
+    private void RotateObjectManually(GameObject instigator, InteractionPhase phase, float delta)
     {
-        objectToRotate.Rotate(0, manualRotationRate * delta, 0, Space.World);
+        switch (phase)
+        {
+            case InteractionPhase.CONTINUED:
+                objectToRotate.Rotate(0, manualRotationRate * delta, 0, Space.World);
+                break;
+            case InteractionPhase.CANCELLED:
+                break;
+            default:
+                break;
+        }
     }
 }
