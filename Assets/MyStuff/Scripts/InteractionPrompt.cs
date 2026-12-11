@@ -28,7 +28,6 @@ public class InteractionPrompt : MonoBehaviour
 
     private void OnOverlap(Collider other)
     {
-        Debug.Log("hi");
         Show();
     }
 

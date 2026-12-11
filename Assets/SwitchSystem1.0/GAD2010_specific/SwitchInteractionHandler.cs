@@ -38,6 +38,7 @@ public class SwitchInteractionHandler : Interaction
 
     }
 
+
     private void UpdateInteractAvailable()
     {
         if (toggleableSwitch.notInteractable)
@@ -81,5 +82,6 @@ public class SwitchInteractionHandler : Interaction
             OnInteractUnavailable?.Invoke(); 
         }
     }
+
 
 }
