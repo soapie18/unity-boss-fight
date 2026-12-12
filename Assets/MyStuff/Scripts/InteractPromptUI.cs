@@ -1,13 +1,11 @@
-using System;
 using TMPro;
 using UnityEngine;
-using UnityEngine.UIElements;
 
 public class InteractPromptUI : MonoBehaviour
 {
     private Interactor interactor;
     public GameObject promptUI;
-    public TMP_Text UItext;
+    public TMP_Text promptText;
 
     private void OnEnable()
     {
@@ -40,7 +38,7 @@ public class InteractPromptUI : MonoBehaviour
 
     private void ShowPrompt(GameObject instigator, Interaction interaction)
     {
-        UItext.text = interaction.promptText;
+        promptText.text = interaction.promptText;
         promptUI.SetActive(true);
     }
 

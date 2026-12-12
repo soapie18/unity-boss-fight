@@ -28,7 +28,22 @@ public class Banisher : MonoBehaviour
     {
         if (other.CompareTag("Banisher"))
         {
-            Banish();
+            Debug.Log("Detected Banisher");
+
+            other.TryGetComponent<FadeTransition>(out FadeTransition fadeTransition);
+
+            if(fadeTransition != null)
+            {
+                fadeTransition.FadeToBlack();
+
+                /* Banish() should be called after fade transition is done */
+                fadeTransition.OnFadeFinished.AddListener(Banish);
+            }
+            else
+            {
+                Debug.Log("Couldn't find fadeTransition Component");
+            }
+            
         }
     }
 }
