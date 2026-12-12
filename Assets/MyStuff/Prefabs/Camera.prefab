@@ -156,6 +156,7 @@ GameObject:
   - component: {fileID: 4881526386152545123}
   - component: {fileID: 594232005302782420}
   - component: {fileID: 624651933814462892}
+  - component: {fileID: 3927249085806737442}
   m_Layer: 0
   m_Name: BanishingTrigger
   m_TagString: Banisher
@@ -211,6 +212,23 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 4.87
   m_Center: {x: 0.09391838, y: -8.94, z: 5.78}
+--- !u!114 &3927249085806737442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961755208690941561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
+  fadeScreen: {fileID: 0}
+  fadeDuration: 0.5
+  OnFadeFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8317877219374777728
 GameObject:
   m_ObjectHideFlags: 0

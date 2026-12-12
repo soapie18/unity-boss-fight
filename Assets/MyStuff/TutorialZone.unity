@@ -2627,6 +2627,12 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &11754415 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+    type: 3}
+  m_PrefabInstance: {fileID: 1229772344}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &11924689 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7482483726937206016, guid: bd7cf5ac836216a42953e8640341336d,
@@ -21215,6 +21221,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1304209127}
     m_Modifications:
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1583247938}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
       propertyPath: cycleLength
@@ -76762,7 +76808,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MoveTween
   objectToMove: {fileID: 243759280}
   animationDuration: 5
-  animationDistance: 10
+  animationDistance: 8
   axisOfMovement: 2
 --- !u!23 &243759278
 MeshRenderer:
@@ -121807,7 +121853,15 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1468502592}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1468502591}
   m_SourcePrefab: {fileID: 100100000, guid: f206bd7dc3591be4e8243d6d44af22c8, type: 3}
 --- !u!1 &380699338
 GameObject:
@@ -133453,6 +133507,46 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1131335134}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8317877219374777728, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
@@ -165920,6 +166014,12 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &510348535 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+    type: 3}
+  m_PrefabInstance: {fileID: 376005962}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &511505187
 GameObject:
   m_ObjectHideFlags: 0
@@ -200242,7 +200342,7 @@ PrefabInstance:
     - target: {fileID: 2624775946122123023, guid: 59f41b26d0499fc40a1ef4c15175e7d3,
         type: 3}
       propertyPath: promptText
-      value: Rotate Bridge
+      value: Rotate bridge
       objectReference: {fileID: 0}
     - target: {fileID: 2624775946122123023, guid: 59f41b26d0499fc40a1ef4c15175e7d3,
         type: 3}
@@ -222652,6 +222752,18 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!114 &672976783 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 795434127}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!1001 &673199922
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -227558,6 +227670,18 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!114 &683104748 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 1410918367}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!1001 &684560657
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -244561,6 +244685,18 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!114 &752325852 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 7033335578450932871}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!43 &752478612
 Mesh:
   m_ObjectHideFlags: 0
@@ -254052,7 +254188,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -257686,6 +257822,46 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 5.62
       objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 672976783}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
       propertyPath: cycleLength
@@ -257693,8 +257869,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
+      propertyPath: loopCycleLength
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
       propertyPath: rotationDistance
       value: -110
+      objectReference: {fileID: 0}
+    - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: backForthRotationDistance
+      value: -170
       objectReference: {fileID: 0}
     - target: {fileID: 8317877219374777728, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
@@ -370592,7 +370778,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
-  notInteractable: 0
+  notInteractable: 1
   startInB: 1
   onTimerForB: 1
   timeSpentInB: 5
@@ -399354,6 +399540,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b87059971dd49da439d66f486c55efcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ToggleableBanisher
+--- !u!114 &1131335134 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 420993467}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!1 &1131671252
 GameObject:
   m_ObjectHideFlags: 0
@@ -430872,7 +431070,15 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1633782005}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f206bd7dc3591be4e8243d6d44af22c8,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1633782004}
   m_SourcePrefab: {fileID: 100100000, guid: f206bd7dc3591be4e8243d6d44af22c8, type: 3}
 --- !u!4 &1230027309 stripped
 Transform:
@@ -501034,6 +501240,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.x
       value: 50
       objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 683104748}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 8317877219374777728, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
       propertyPath: m_Name
@@ -514898,7 +515144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
-  notInteractable: 0
+  notInteractable: 1
   startInB: 0
   onTimerForB: 1
   timeSpentInB: 5
@@ -518108,6 +518354,7 @@ GameObject:
   - component: {fileID: 1448165827}
   - component: {fileID: 1448165826}
   - component: {fileID: 1448165825}
+  - component: {fileID: 1448165829}
   m_Layer: 0
   m_Name: hangingcage (7)
   m_TagString: Untagged
@@ -518128,9 +518375,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveTween
   objectToMove: {fileID: 1448165828}
-  animationDuration: 5
-  animationDistance: 8
-  axisOfMovement: 0
+  animationDuration: 9
+  animationDistance: -9
+  axisOfMovement: 2
 --- !u!23 &1448165826
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -518204,6 +518451,56 @@ Transform:
   - {fileID: 1159078311}
   m_Father: {fileID: 917368778}
   m_LocalEulerAnglesHint: {x: -0.332, y: -109.914, z: 0}
+--- !u!114 &1448165829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448165824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 0
+  startInB: 1
+  onTimerForB: 1
+  timeSpentInB: 10
+  tracked: 0
+  tracker: {fileID: 0}
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1448165825}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: MoveObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1448165825}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: ReturnObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 1602608348}
 --- !u!1 &1448934326
 GameObject:
   m_ObjectHideFlags: 0
@@ -528339,6 +528636,72 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 376005962}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1468502591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 510348535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51474a91207e2234cbc11c6478224425, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveTween
+  objectToMove: {fileID: 1468502588}
+  animationDuration: 5
+  animationDistance: -5
+  axisOfMovement: 0
+--- !u!114 &1468502592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 510348535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 1
+  startInB: 1
+  onTimerForB: 1
+  timeSpentInB: 10
+  tracked: 0
+  tracker: {fileID: 0}
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1468502591}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: ReturnObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1468502591}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: MoveObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 1633782005}
 --- !u!1 &1468561453
 GameObject:
   m_ObjectHideFlags: 0
@@ -554053,17 +554416,17 @@ PrefabInstance:
     - target: {fileID: 1384287943196566921, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.19999957
+      value: 0.19999969
       objectReference: {fileID: 0}
     - target: {fileID: 1384287943196566921, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.44500005
+      value: 0.44500017
       objectReference: {fileID: 0}
     - target: {fileID: 1384287943196566921, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.000005
+      value: -4.999999
       objectReference: {fileID: 0}
     - target: {fileID: 1384287943196566921, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -554098,37 +554461,37 @@ PrefabInstance:
     - target: {fileID: 8121961534616886647, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.19999957
+      value: 0.19999969
       objectReference: {fileID: 0}
     - target: {fileID: 8121961534616886647, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.44500005
+      value: 0.44500017
       objectReference: {fileID: 0}
     - target: {fileID: 8121961534616886647, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.000005
+      value: -4.999999
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -152.03
+      value: -117.949455
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.24
+      value: 8.090568
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -33.5
+      value: -52.780167
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.15784264
+      value: 0.5024684
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -554138,7 +554501,7 @@ PrefabInstance:
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.98746437
+      value: 0.8645956
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -554153,7 +554516,7 @@ PrefabInstance:
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -521.83704
+      value: -600.327
       objectReference: {fileID: 0}
     - target: {fileID: 8720214611552470047, guid: e6926cdf018a32743bf3689f64af1ae3,
         type: 3}
@@ -563176,6 +563539,18 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!114 &1583247938 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 76656352}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!1 &1583661514
 GameObject:
   m_ObjectHideFlags: 0
@@ -563212,7 +563587,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 2000}
+  m_SizeDelta: {x: 4000, y: 4000}
   m_Pivot: {x: 0.54, y: -0.09}
 --- !u!114 &1583661516
 MonoBehaviour:
@@ -568980,6 +569355,7 @@ GameObject:
   - component: {fileID: 1602608346}
   - component: {fileID: 1602608345}
   - component: {fileID: 1602608344}
+  - component: {fileID: 1602608348}
   m_Layer: 0
   m_Name: hangingcage (6)
   m_TagString: Untagged
@@ -569000,8 +569376,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveTween
   objectToMove: {fileID: 1602608347}
-  animationDuration: 5
-  animationDistance: 8
+  animationDuration: 4
+  animationDistance: 2
   axisOfMovement: 0
 --- !u!23 &1602608345
 MeshRenderer:
@@ -569076,6 +569452,56 @@ Transform:
   - {fileID: 1424986581}
   m_Father: {fileID: 917368778}
   m_LocalEulerAnglesHint: {x: -0.332, y: -19.914, z: 0}
+--- !u!114 &1602608348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602608343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 0
+  startInB: 0
+  onTimerForB: 1
+  timeSpentInB: 9
+  tracked: 0
+  tracker: {fileID: 0}
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1602608344}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: MoveObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1602608344}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: ReturnObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 1448165829}
 --- !u!1 &1603374126
 GameObject:
   m_ObjectHideFlags: 0
@@ -582826,6 +583252,72 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1229772344}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1633782004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11754415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51474a91207e2234cbc11c6478224425, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveTween
+  objectToMove: {fileID: 1633782001}
+  animationDuration: 5
+  animationDistance: 5
+  axisOfMovement: 0
+--- !u!114 &1633782005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11754415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34052c770c208ad4fb865df9f42a549a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreeToggleSwitch
+  notInteractable: 1
+  startInB: 0
+  onTimerForB: 1
+  timeSpentInB: 10
+  tracked: 0
+  tracker: {fileID: 0}
+  OnStateA:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1633782004}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: MoveObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnStateB:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1633782004}
+        m_TargetAssemblyTypeName: MoveTween, Assembly-CSharp
+        m_MethodName: ReturnObject
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  SwitchesLinkedTo:
+  - {fileID: 1468502592}
 --- !u!1 &1636345502
 GameObject:
   m_ObjectHideFlags: 0
@@ -610683,7 +611175,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MoveTween
   objectToMove: {fileID: 1742348570}
   animationDuration: 5
-  animationDistance: 10
+  animationDistance: 8
   axisOfMovement: 2
 --- !u!23 &1742348568
 MeshRenderer:
@@ -664722,7 +665214,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MoveTween
   objectToMove: {fileID: 1913599780}
   animationDuration: 5
-  animationDistance: 10
+  animationDistance: 8
   axisOfMovement: 2
 --- !u!23 &1913599778
 MeshRenderer:
@@ -686019,6 +686511,7 @@ GameObject:
   - component: {fileID: 1990512253}
   - component: {fileID: 1990512252}
   - component: {fileID: 1990512256}
+  - component: {fileID: 1990512257}
   m_Layer: 0
   m_Name: Console
   m_TagString: Untagged
@@ -686166,6 +686659,28 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   SwitchesLinkedTo: []
+--- !u!114 &1990512257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1990512250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b92abba3a859a14cba9e1744a2a082e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchInteractionHandler
+  promptText: Operate elevator
+  InteractionType: 0
+  _enabled: 1
+  <OneShot>k__BackingField: 0
+  <Duration>k__BackingField: 2
+  <ProgressMethod>k__BackingField: 0
+  timeout: 0.1
+  OnInteractUnavailable:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1991059957
 GameObject:
   m_ObjectHideFlags: 0
@@ -686528,6 +687043,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 184246290}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1991931827 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+    type: 3}
+  m_PrefabInstance: {fileID: 2054849518}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f49f6a16d54d8a24a9623f16b71d16f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
 --- !u!4 &1993125196 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 04d8dd2f0e4b39041bc67323c4426385,
@@ -706366,6 +706893,46 @@ PrefabInstance:
         type: 3}
       propertyPath: fadeTime
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1991931827}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
@@ -750436,6 +751003,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1304209127}
     m_Modifications:
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: fadeScreen
+      value: 
+      objectReference: {fileID: 1583661518}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 752325852}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: FadeToClear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: FadeTransition, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927249085806737442, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: OnFadeFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
       propertyPath: cycleLength
@@ -750443,8 +751050,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
+      propertyPath: loopCycleLength
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
       propertyPath: rotationDistance
       value: -100
+      objectReference: {fileID: 0}
+    - target: {fileID: 5319406963580878827, guid: 30232c1fa8198724a85257b6758ca068,
+        type: 3}
+      propertyPath: backForthRotationDistance
+      value: -70
       objectReference: {fileID: 0}
     - target: {fileID: 8317877219374777728, guid: 30232c1fa8198724a85257b6758ca068,
         type: 3}
@@ -751469,7 +752086,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 90.5}
-  m_SizeDelta: {x: 300, y: 60}
+  m_SizeDelta: {x: 400, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &8694470237610897339
 BoxCollider:
@@ -751592,7 +752209,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Interact
+  m_text: Hold to rotate camera
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ce1b860803e6b5b44ae0d48c86414b58, type: 2}
   m_sharedMaterial: {fileID: 391012048340619674, guid: ce1b860803e6b5b44ae0d48c86414b58,

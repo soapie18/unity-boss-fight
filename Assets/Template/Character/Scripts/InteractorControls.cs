@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class InteractorControls : MonoBehaviour
 {
     public HoldState HoldingState {  get; private set; }
-    [SerializeField] InteractBar interactBar;
+    /*[SerializeField] InteractBar interactBar;*/
     [SerializeField] Animator animator;
 
     private const float HoldThreshold = 0.2f;
@@ -38,7 +38,7 @@ public class InteractorControls : MonoBehaviour
                 if (longData.success)
                 {
                     animator.SetBool("Interacting", true);
-                    interactBar.CurrentInteraction = longData.interaction;
+                    /*interactBar.CurrentInteraction = longData.interaction;*/
                     if (longData.phase == InteractionPhase.COMPLETED)
                     {
                         Interrupt();
@@ -96,7 +96,7 @@ public class InteractorControls : MonoBehaviour
         else
         {
             HoldingState = HoldState.NONE;
-            interactBar.CurrentInteraction = null;
+            /*interactBar.CurrentInteraction = null;*/
         }  
     }
 
