@@ -112,7 +112,7 @@ public class ManualDecayTranslator : MonoBehaviour
     }
 
     private void Update()
-    {s
+    {
         if (reversing)
         {
             controller.enabled = false;
