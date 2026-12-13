@@ -40,12 +40,12 @@ public class ManualDecayingRotator : MonoBehaviour
 
     private void Awake()
     {
-        DetermineAxis();
+        SetDirection();
 
         startingRotation = objectToRotate.rotation;
     }
 
-    private void DetermineAxis()
+    private void SetDirection()
     {
         switch (rotationAxis)
         {
@@ -78,6 +78,8 @@ public class ManualDecayingRotator : MonoBehaviour
                     break;
                 }
         }
+
+
     }
 
     private void ReverseRotation(float delta)
