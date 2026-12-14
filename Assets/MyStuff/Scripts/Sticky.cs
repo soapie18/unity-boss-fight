@@ -4,14 +4,16 @@ public class Sticky : MonoBehaviour
 {
     //Simple script only designed for player to move with platforms, since my game has no need for any other objects to be moveable in this sense. 
 
-    private Collider platform;
+    public Collider platform;
     private CharacterController player;
     private Vector3 platformLastPos;
 
     private void Awake()
     {
-        platform = GetComponent<Collider>();
-
+        if(platform == null)
+        {
+            platform = GetComponent<Collider>();
+        }
         platformLastPos = platform.transform.position;
     }
 
