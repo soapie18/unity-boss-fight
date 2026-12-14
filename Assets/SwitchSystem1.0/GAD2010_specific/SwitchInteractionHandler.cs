@@ -3,6 +3,10 @@ using UnityEngine.Events;
 
 public class SwitchInteractionHandler : Interaction
 {
+
+    [SerializeField] AudioBank audioBank;
+    [SerializeField] Transform emitter;
+
     private Switch toggleableSwitch;
     private bool interactAvailable = true;
 

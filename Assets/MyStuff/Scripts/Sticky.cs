@@ -45,7 +45,7 @@ public class Sticky : MonoBehaviour
             player = null;
         }
     }
-
+    
     private void Update()
     {
         if (player != null)
