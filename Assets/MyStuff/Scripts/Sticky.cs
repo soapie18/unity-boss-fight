@@ -39,7 +39,7 @@ public class Sticky : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             /* The BoxCollider I made earlier is what would have fired this event, so im just destroying it now */
-            Destroy(other);
+            other.enabled = false;
             player = null;
         }
     }
