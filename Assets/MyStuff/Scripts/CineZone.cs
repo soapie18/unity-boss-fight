@@ -8,15 +8,22 @@ public class CineZone : MonoBehaviour
 
     public UnityEvent OnCutsceneStart;
 
+    private bool doneOnce = false;
+
     private void OnTriggerEnter(Collider other)
     {
-        other.TryGetComponent<Interactor>(out Interactor player);
-
-        if (player)
+        if(!doneOnce)
         {
-            cam.Priority = 1000;
+            other.TryGetComponent<Interactor>(out Interactor player);
 
-            OnCutsceneStart?.Invoke();
+            if (player)
+            {
+                cam.Priority = 1000;
+
+                OnCutsceneStart?.Invoke();
+
+                doneOnce = true;
+            }
         }
     }
 
@@ -26,5 +33,10 @@ public class CineZone : MonoBehaviour
         cam.Priority = 1000;
 
         OnCutsceneStart?.Invoke();
+    }
+
+    public void ResetCamPriority()
+    {
+        cam.Priority = -1;
     }
 }

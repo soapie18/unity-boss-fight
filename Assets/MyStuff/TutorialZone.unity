@@ -56920,21 +56920,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!43 &172069097
 Mesh:
   m_ObjectHideFlags: 0
@@ -100578,6 +100569,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -147796,6 +147789,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -188407,6 +188402,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -254353,6 +254350,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -297362,21 +297361,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!43 &833478950
 Mesh:
   m_ObjectHideFlags: 0
@@ -313320,6 +313310,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -316359,7 +316351,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 202392480}
@@ -316374,6 +316366,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &879736204
 GameObject:
   m_ObjectHideFlags: 0
@@ -316501,21 +316496,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!43 &880386246
 Mesh:
   m_ObjectHideFlags: 0
@@ -355450,6 +355436,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -364820,7 +364808,7 @@ PrefabInstance:
     - target: {fileID: 853952027894717643, guid: 30d64019e888f424798fd706658a91be,
         type: 3}
       propertyPath: m_VersionIndex
-      value: 6071
+      value: 6074
       objectReference: {fileID: 0}
     - target: {fileID: 1686967819528869957, guid: 30d64019e888f424798fd706658a91be,
         type: 3}
@@ -389111,21 +389099,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!65 &1082047502
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -538954,7 +538933,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1493092624
 Transform:
   m_ObjectHideFlags: 0
@@ -607700,6 +607679,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -608610,21 +608591,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1730724856 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 675653325901091572, guid: 1b8832a30247b5943ba0f52bd2ec3d73,
@@ -669822,6 +669794,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -682749,7 +682723,7 @@ PrefabInstance:
     - target: {fileID: 853952027894717643, guid: 30d64019e888f424798fd706658a91be,
         type: 3}
       propertyPath: m_VersionIndex
-      value: 6071
+      value: 6074
       objectReference: {fileID: 0}
     - target: {fileID: 1686967819528869957, guid: 30d64019e888f424798fd706658a91be,
         type: 3}
@@ -686648,6 +686622,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []
@@ -720517,21 +720493,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 1583661518}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1730065276}
-        m_TargetAssemblyTypeName: FadeTransition, Assembly-CSharp
-        m_MethodName: FadeToClear
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  OnFadeClearFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2074237705
 GameObject:
   m_ObjectHideFlags: 0
@@ -745830,6 +745797,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6236810352799041159, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6236810352799041159, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6236810352799041159, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6236810352799041159, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8142651133414844327, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8142651133414844327, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8142651133414844327, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8142651133414844327, guid: 9081093584b1e2a42a09ae38e7b9a2ba,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -749367,6 +749374,8 @@ MonoBehaviour:
   <Duration>k__BackingField: 2
   <ProgressMethod>k__BackingField: 0
   timeout: 0.1
+  audioBank: {fileID: 0}
+  emitter: {fileID: 0}
   OnInteractUnavailable:
     m_PersistentCalls:
       m_Calls: []

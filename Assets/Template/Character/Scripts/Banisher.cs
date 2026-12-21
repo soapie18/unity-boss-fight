@@ -37,7 +37,7 @@ public class Banisher : MonoBehaviour
                 fadeTransition.FadeToBlack();
 
                 /* Banish() should be called after fade transition is done */
-                fadeTransition.OnFadeFinished.AddListener(Banish);
+                fadeTransition.OnFadeBlackFinished.AddListener(Banish);
             }
             else
             {

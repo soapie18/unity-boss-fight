@@ -9,7 +9,8 @@ public class FadeTransition : MonoBehaviour
     [SerializeField] private float fadeDuration = 3.0f;
     private float currentAlpha = 0.0f;
 
-    public UnityEvent OnFadeFinished;
+    public UnityEvent OnFadeBlackFinished;
+    public UnityEvent OnFadeClearFinished;
 
     private void Awake()
     {
@@ -50,7 +51,11 @@ public class FadeTransition : MonoBehaviour
 
         if (fadingToBlack)
         {
-            OnFadeFinished?.Invoke();
+            OnFadeBlackFinished?.Invoke();
+        }
+        else
+        {
+            OnFadeClearFinished?.Invoke();
         }
     }
 

@@ -226,7 +226,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeTransition
   fadeScreen: {fileID: 0}
   fadeDuration: 0.5
-  OnFadeFinished:
+  OnFadeBlackFinished:
+    m_PersistentCalls:
+      m_Calls: []
+  OnFadeClearFinished:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &8317877219374777728

@@ -3,26 +3,19 @@ using UnityEngine;
 
 public class SpherecastBanisher : MonoBehaviour
 {
-    private Coroutine randomKid;
     private GameObject player;
+    [SerializeField] private LayerMask layerMask;
     [SerializeField] private Collider raycastZone;
-    [SerializeField] private Transform startPoint;
-    public LayerMask layerMask;
-    private bool playerHit = false;
-    private bool playerInRange = false;
-
+    [SerializeField] private Transform rayStartPoint;
     [SerializeField] Transform hitPoint;
+    [SerializeField] FadeTransition fadeTransition;
 
-    void Awake()
-    {/*
-        layerMask = LayerMask.GetMask("Player", "Cover");*/
-    }
 
     public void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            playerInRange = true;
+            player = other.gameObject;
 
             StartCoroutine(RaycastForPlayer());
         }
@@ -32,9 +25,6 @@ public class SpherecastBanisher : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            Debug.Log("Bye");
-            playerInRange = false;
-
             StopAllCoroutines();
         }
     }
@@ -43,33 +33,28 @@ public class SpherecastBanisher : MonoBehaviour
     {
         while (true)
         {
-            Debug.Log("Raycasting..");
 
             Debug.DrawRay(transform.position, hitPoint.position - transform.position);
 
 
             if (Physics.Raycast(transform.position, hitPoint.position - transform.position, out RaycastHit hitInfo, 50, layerMask))
             {
-                Debug.Log("Hit something: " + hitInfo.collider);
 
                 if (hitInfo.collider.gameObject.CompareTag("Player"))
                 {
                     Debug.Log("Player hit");
+                    Debug.Log(player);
 
-                    playerHit = true;
-
-                    /* Get the necessary components to trigger the death stuff *//*
-                    var fadeTransition = player.GetComponentInParent<FadeTransition>();
-                    var banisher = player.GetComponentInParent<Banisher>();
-
-                    if(fadeTransition != null)
+                    /* Get the necessary component to trigger the death stuff */
+                    
+                    if (player.TryGetComponent<Banisher>(out Banisher banisher))
                     {
+                        Debug.Log("Found banisher");
+
                         fadeTransition.FadeToBlack();
 
-                        *//*if(banisher != null)
-
-                        fadeTransition.OnFadeFinished.AddListener(banisher.Banish);*//*
-                    }*/
+                        fadeTransition.OnFadeBlackFinished.AddListener(banisher.Banish);
+                    }
                 }
             }
 
